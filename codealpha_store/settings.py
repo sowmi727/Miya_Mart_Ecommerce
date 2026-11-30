@@ -23,9 +23,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-_a9$^qy0dkyqg(f6ur&u=)kh%rj6u^uq%3%&)mqqs_40^vohg!'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [ 'miya-mart.onrender.com']
 
 
 # Application definition
